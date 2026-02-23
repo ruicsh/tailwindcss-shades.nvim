@@ -31,6 +31,8 @@ Or with `lazy.nvim`:
 
 ## Usage
 
+For full documentation, run `:help tailwindcss-shades`.
+
 ### Commands
 
 - `:TailwindShadesGenerate`: Generate the palette in Tailwind configuration format.

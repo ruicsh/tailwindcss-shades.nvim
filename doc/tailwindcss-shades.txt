@@ -1,0 +1,48 @@
+*tailwindcss-shades.txt*	For Neovim version 0.8+	Last change: 2026 Feb 23
+
+==============================================================================
+TAILWIND-SHADES.NVIM				  *tailwindcss-shades*
+
+A Neovim plugin to generate Tailwind CSS color palettes from a single color.
+
+==============================================================================
+CONTENTS					    *tailwindcss-shades-contents*
+
+1. Introduction .............................. |tailwindcss-shades-intro|
+2. Commands .................................. |tailwindcss-shades-commands|
+3. Configuration ............................. |tailwindcss-shades-config|
+
+==============================================================================
+1. INTRODUCTION					      *tailwindcss-shades-intro*
+
+tailwindcss-shades.nvim is a simple utility to generate a full palette of
+shades (50-950) for a given base color. It can output the results as a
+Tailwind configuration object or as CSS variables.
+
+It supports hex and RGB color formats and automatically suggests a name for
+the color based on its proximity to standard Tailwind colors.
+
+==============================================================================
+2. COMMANDS					  *tailwindcss-shades-commands*
+
+:TailwindShadesGenerate				* :TailwindShadesGenerate*
+	Generate a Tailwind CSS color palette object (shades 50-950).
+	If in visual mode, it uses the selection as the base color.
+	If in normal mode, it attempts to find a hex color under the cursor.
+	Prompts for the base color and the color name.
+
+:TailwindShadesGenerateCSSVars			* :TailwindShadesGenerateCSSVars*
+	Similar to |:TailwindShadesGenerate|, but generates the palette as
+	CSS variables (e.g., `--color-blue-500: #...;`).
+
+==============================================================================
+3. CONFIGURATION				    *tailwindcss-shades-config*
+
+Currently, the plugin does not require any configuration. You can initialize it
+with:
+>lua
+	require("tailwindcss-shades").setup({})
+<
+
+==============================================================================
+vim:tw=78:ts=8:ft=help:norl:
